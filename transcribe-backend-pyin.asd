@@ -1,7 +1,7 @@
 (defsystem "transcribe-backend-pyin"
   :version "0.1.0"
   :description "pYIN pitch tracking and HMM note segmentation as a transcribe-protocol backend: probabilistic YIN thresholds under a beta prior, a pitch and voicing HMM decoded by Viterbi, an energy-dip onset cue, and a note HMM with vibrato smoothing and a minimum note length, for one sung or hummed line at 16 kHz"
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ((:version "transcribe-protocol" "0.1.0")
                (:version "audio-protocol" "0.2.0"))
